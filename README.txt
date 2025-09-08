@@ -66,10 +66,10 @@ Complications include cardiovascular disease, neuropathy, and kidney damage.
 ## 🖼️ Demo
 
 ### Flask App Running
-![Flask backend running](docs/flask_running.png)
+![Flask backend running](docs/flask_running.PNG)
 
 ### Client Query + Response
-![Client query response](docs/client_response.png)
+![Client query response](docs/client_response.PNG)
 
 📂 Project Structure
 
